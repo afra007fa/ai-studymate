@@ -9,6 +9,7 @@
 - **Internship:** DevNest Generative AI Internship
 - **Duration:** 30 Days
 - **GitHub Repository:** https://github.com/afra007fa/ai-studymate
+- **Project Planning Report:** [View PDF](AI_StudyMate_Revised_Project_Planning_Report.pdf)
 
 ## 🎯 Project Overview
 

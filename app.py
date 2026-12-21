@@ -45,3 +45,4 @@ if uploaded_file is not None:
 
     else:
         st.warning("No readable text was found in this PDF.")
+        

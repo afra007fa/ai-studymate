@@ -25,3 +25,4 @@ logs/
 .pytest_cache/
 .coverage
 data/chroma_db/
+data/*.db

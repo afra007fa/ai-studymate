@@ -8,4 +8,5 @@ langchain-community
 sentence-transformers
 chromadb
 langchain-huggingface
-langchain-chromalangchain-text-splitters
+langchain-chroma
+langchain-text-splitters
